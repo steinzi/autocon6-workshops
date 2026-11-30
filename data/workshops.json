@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-19T09:30:00-07:00",
+  "updated": "2026-11-30T12:53:00-07:00",
   "event": {
     "name": "AutoCon 6",
     "city": "Tucson, AZ",
@@ -632,16 +632,29 @@
       "sold_out": true,
       "room": null,
       "slack": "ac6-ws-c4",
-      "tldr": "Network as Code with Meraki APIs, Terraform and GitHub Actions, plus pre-change validation and Robot Framework testing.",
+      "tldr": "Attendees build a Network as Code workflow for Meraki and IOS-XE devices using APIs, Terraform, GitHub Actions, custom pre-change validation, and Robot Framework testing to define, validate, deploy, and verify network changes. The Meraki and IOS-XE environment serves as the practical example, but the methodology applies to any programmable network technology.",
       "prep": [],
-      "links": [],
+      "links": [
+        {
+          "label": "Lab guide",
+          "url": "https://netascode.github.io/autocon-6-workshop-docs/"
+        },
+        {
+          "label": "Lab repo",
+          "url": "https://github.com/netascode/autocon-6-workshop"
+        },
+        {
+          "label": "Network as Code docs",
+          "url": "https://netascode.cisco.com"
+        }
+      ],
       "notes": [],
       "topics": [
         "cicd",
         "iac"
       ],
-      "openness": "product",
-      "openness_note": "Open tooling (Terraform, Robot Framework), but it drives Cisco Meraki.",
+      "openness": "open",
+      "openness_note": "The Network as Code Terraform modules and providers, the validation and test tooling, and Robot Framework are open source. Meraki and IOS-XE are the example targets.",
       "naf_core": [
         "intent",
         "executor",
@@ -651,7 +664,7 @@
         "orchestration",
         "observability"
       ],
-      "naf_note": "Network as Code: YAML/Terraform intent, applied to Meraki through a CI pipeline with Robot tests."
+      "naf_note": "Network as Code: YAML/Terraform intent, applied to Meraki and IOS-XE through a CI pipeline with pre-change validation and Robot tests."
     },
     {
       "code": "D1",
